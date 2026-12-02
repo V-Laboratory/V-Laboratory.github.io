@@ -48,6 +48,7 @@ const App = () => {
         setIsMenuOpen((prev) => !prev);
     };
     const images = [
+        { src: process.env.PUBLIC_URL + '/gallery/2026_spring_1.jpg', alt: 'pair01' },
         { src: process.env.PUBLIC_URL + '/gallery/2025_jeju_2.jpg', alt: 'pair01' },
         { src: process.env.PUBLIC_URL + '/gallery/2025_jeju_1.jpg', alt: 'pair01' },
         { src: process.env.PUBLIC_URL + '/home/main_img_1.jpg', alt: 'pair01' },

@@ -37,30 +37,6 @@ const publications = [
     },
     { 
         year: "Preprints", 
-        title: "2Xplat: Decoupling Geometry and Appearance Modeling for Feed-Forward 3D Gaussian Splatting", 
-        journal: "arXiv:2603.21064", 
-        authors: "Hwasik Jeong*, Seungryong Lee*, Gyeongjin Kang, Seungkwon Yang, Xiangyu Sun, Seungtae Nam, Eunbyung Park",
-        links: {
-            paper: "https://arxiv.org/abs/2603.21064",
-            project: "https://hwasikjeong.github.io/2Xplat/",
-            code: "https://github.com/HwasikJeong/2Xplat",
-            thumbs: process.env.PUBLIC_URL + '/thumb/2Xplat.jpg'
-        } 
-    },
-    { 
-        year: "Preprints", 
-        title: "3DreamBooth: High-Fidelity 3D Subject-Driven Video Generation Model", 
-        journal: "arXiv:2603.18524", 
-        authors: "Hyun-kyu Ko*, Jihyeon Park*, Younghyun Kim, Dongheok Park, Eunbyung Park",
-        links: {
-            paper: "https://arxiv.org/abs/2603.18524",
-            project: "https://ko-lani.github.io/3DreamBooth/",
-            code: "https://github.com/Ko-Lani/3DreamBooth",
-            thumbs: process.env.PUBLIC_URL + '/thumb/3Dream.jpg'
-        } 
-    },
-    { 
-        year: "Preprints", 
         title: "ILV: Iterative Latent Volumes for Fast and Accurate Sparse-View CT Reconstruction", 
         journal: "arXiv:2603.14915", 
         authors: "Seungryong Lee, Woojeong Baek, Joosang Lee, Eunbyung Park",
@@ -116,6 +92,30 @@ const publications = [
             project: "https://ohsngjun.github.io/3D-4DGS/",
             code: "https://github.com/ohsngjun/3D-4DGS",
             thumbs: process.env.PUBLIC_URL + '/thumb/3D-4DGS.jpg'
+        } 
+    },
+    { 
+        year: "2027", 
+        title: "2Xplat: Decoupling Geometry and Appearance Modeling for Feed-Forward 3D Gaussian Splatting", 
+        journal: "AAAI 2027", 
+        authors: "Hwasik Jeong*, Seungryong Lee*, Gyeongjin Kang, Seungkwon Yang, Xiangyu Sun, Seungtae Nam, Eunbyung Park",
+        links: {
+            paper: "https://arxiv.org/abs/2603.21064",
+            project: "https://hwasikjeong.github.io/2Xplat/",
+            code: "https://github.com/HwasikJeong/2Xplat",
+            thumbs: process.env.PUBLIC_URL + '/thumb/2Xplat.jpg'
+        } 
+    },
+    { 
+        year: "2027",
+        title: "3DreamBooth: High-Fidelity 3D Subject-Driven Video Generation Model", 
+        journal: "AAAI 2027", 
+        authors: "Hyun-kyu Ko*, Jihyeon Park*, Younghyun Kim, Dongheok Park, Eunbyung Park",
+        links: {
+            paper: "https://arxiv.org/abs/2603.18524",
+            project: "https://ko-lani.github.io/3DreamBooth/",
+            code: "https://github.com/Ko-Lani/3DreamBooth",
+            thumbs: process.env.PUBLIC_URL + '/thumb/3Dream.jpg'
         } 
     },
     { 
